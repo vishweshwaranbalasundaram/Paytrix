@@ -2,6 +2,8 @@
 
 # Paytrix
 
+**Live demo:** https://paytrix-flax.vercel.app
+
 ### Safe Agentic Commerce Infrastructure
 
 **"Let AI decide. Never let AI overspend."**
